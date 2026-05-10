@@ -1,0 +1,41 @@
+npm i axios react-router-dom react-hook-form react-toastify 
+npm install tailwindcss @tailwindcss/vite
+
+
+public pages: 
+    without login it can open
+    login
+    signup
+    aboutus
+    contactus
+private page:
+    without auth authorization it can't open
+    then redirect to login page
+    hompage
+    booking
+    payment
+
+layout:
+admin: sidebar
+user: navbar
+driver:sidebar
+
+
+API -->CALl [frontend] --> every api call token
+User / drive/ admin ---> token --> localhost[localstorage]==>deploy[cookie --> httponly]
+
+for eg:
+/booking ---> it is expecting token --> localstorage --->header token
+/payment ---> it is expecting token --> localstorage --->header token
+/dashboard ---> it is expecting token --> localstorage --->header token
+/mybooking ---> it is expecting token --> localstorage --->header token
+/profile ---> it is expecting token --> localstorage --->header token
+
+globlal interceptor -->AXIOS --> request --> every api call token
+
+diff bw fetch and axios:
+
+axios can have 2 interceptors 
+request:
+response:
+
